@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitud de Crédito - Soluciones Nomicredit</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="sheet">
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="hdr">
+      <div class="hdr__logo">
+        <img src="assets/logo-nomi.jpeg" alt="Nomicredit">
+      </div>
+
+      <div class="hdr__title">
+        <div class="hdr__brand">Soluciones Nomicredit</div>
+      </div>
+
+      <div class="hdr__banner">
+        <div class="hdr__bannerText">SOLICITUD DE CRÉDITO</div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- FECHA -->
+      <div class="row row-fecha">
+        <label class="lbl">Fecha</label>
+        <span class="colon">:</span>
+        <input type="date" class="input input-fecha">
+      </div>
+
+      <!-- INFORMACIÓN PERSONAL -->
+      <div class="section-title">INFORMACIÓN PERSONAL</div>
+
+      <div class="row">
+        <label class="lbl">Nombre</label>
+        <span class="colon">:</span>
+        <input type="text" class="input input-full">
+      </div>
+
+      <div class="row-curp-tel">
+        <label class="lbl">CURP</label>
+        <span class="colon">:</span>
+        <input type="text" class="input">
+
+        <label class="lbl lbl-right">Tel.</label>
+        <span class="colon">:</span>
+        <input type="tel" class="input">
+      </div>
+
+      <div class="row">
+        <label class="lbl">Domicilio</label>
+        <span class="colon">:</span>
+        <textarea class="input textarea-dom" rows="2"></textarea>
+      </div>
+
+      <div class="two-cols">
+        <div>
+          <div class="row">
+            <label class="lbl">C.P.</label>
+            <span class="colon">:</span>
+            <input type="text" class="input">
+          </div>
+
+          <div class="row">
+            <label class="lbl">Ciudad</label>
+            <span class="colon">:</span>
+            <input type="text" class="input">
+          </div>
+
+          <div class="row">
+            <label class="lbl">Estado</label>
+            <span class="colon">:</span>
+            <input type="text" class="input">
+          </div>
+        </div>
+
+        <div>
+          <div class="row">
+            <label class="lbl">CLABE interbancaria</label>
+            <span class="colon">:</span>
+            <input type="text" class="input">
+          </div>
+
+          <div class="row">
+            <label class="lbl">Banco</label>
+            <span class="colon">:</span>
+            <input type="text" class="input">
+          </div>
+
+          <div class="row">
+            <label class="lbl">Disposición</label>
+            <span class="colon">:</span>
+            <select class="input">
+              <option value=""></option>
+              <option>Transferencia</option>
+              <option>Efectivo</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- DATOS DEL EMPLEO -->
+      <div class="section-title">DATOS DEL EMPLEO</div>
+
+      <table class="empleo-table">
+        <thead>
+          <tr>
+            <th>Nombre del empleo</th>
+            <th>Domicilio (Calle y número, Municipio, Estado y C.P.)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="text" class="input"></td>
+            <td><textarea class="input textarea-dom" rows="2"></textarea></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- CONDICIONES DEL PRÉSTAMO -->
+      <div class="section-title">CONDICIONES DEL PRÉSTAMO</div>
+
+      <p class="condiciones-text">
+        Con el fin de cubrir los costos administrativos, operativos y de análisis relacionados con la formalización
+        del presente acuerdo de crédito, se cobrará una comisión única equivalente al cinco por ciento (5%) del monto
+        total del crédito otorgado.
+      </p>
+
+      <div class="row">
+        <label class="lbl">Monto aprobado</label>
+        <span class="colon">:</span>
+        <input type="text" class="input input-full">
+      </div>
+
+      <div class="row-split">
+        <div class="row">
+          <label class="lbl">Cliente recibe</label>
+          <span class="colon">:</span>
+          <input type="text" class="input">
+        </div>
+
+        <div class="row">
+          <label class="lbl">Cliente paga</label>
+          <span class="colon">:</span>
+          <input type="text" class="input">
+        </div>
+      </div>
+
+      <div class="row-split">
+        <div class="row">
+          <label class="lbl">Plazo del crédito</label>
+          <span class="colon">:</span>
+          <input type="text" class="input">
+        </div>
+
+        <div class="row">
+          <label class="lbl">Parcialidades de pago</label>
+          <span class="colon">:</span>
+          <select class="input">
+            <option value=""></option>
+            <option>Semanal</option>
+            <option>Quincenal</option>
+            <option>Mensual</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <label class="lbl">Total monto a pagar</label>
+        <span class="colon">:</span>
+        <input type="text" class="input input-full">
+      </div>
+
+      <div class="row">
+        <label class="lbl">Fecha de aplicación de los descuentos</label>
+        <span class="colon">:</span>
+        <input type="text" class="input input-full">
+      </div>
+
+      <!-- REFERENCIAS -->
+      <div class="section-title">REFERENCIAS</div>
+
+      <table class="referencias-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Número</th>
+            <th>Parentesco</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><textarea class="input textarea-ref" rows="2"></textarea></td>
+            <td><input type="text" class="input"></td>
+            <td><input type="text" class="input"></td>
+          </tr>
+          <tr>
+            <td><textarea class="input textarea-ref" rows="2"></textarea></td>
+            <td><input type="text" class="input"></td>
+            <td><input type="text" class="input"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="referencias-text">
+        La información proporcionada por las referencias constituye una manifestación de hechos realizada por terceros
+        de buena fe, quienes, bajo su propio juicio y conocimiento, ofrecen una perspectiva sobre la solvencia moral y
+        económica del solicitante.
+      </p>
+
+      <!-- AVAL -->
+      <div class="section-title">AVAL</div>
+
+      <table class="aval-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Número</th>
+            <th>Dirección</th>
+            <th>Parentesco</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><textarea class="input textarea-ref" rows="4"></textarea></td>
+            <td><input type="text" class="input"></td>
+            <td><textarea class="input textarea-ref" rows="7"></textarea></td>
+            <td><input type="text" class="input"></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- FIRMA -->
+      <div class="firma-box">
+        <div class="firma-line"></div>
+        <div class="firma-text">Nombre y firma del trabajador</div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

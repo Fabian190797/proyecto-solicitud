@@ -1,0 +1,284 @@
+*{box-sizing:border-box}
+html,body{height:100%}
+
+body{
+  margin:0;
+  background:#d9dee5;
+  font-family:Arial,Helvetica,sans-serif;
+  color:#111;
+}
+
+.sheet{width:100%;padding:24px 0}
+
+.page{
+  width:816px;
+  margin:0 auto 28px;
+  background:#fff;
+  border:1px solid #cfcfcf;
+  box-shadow:0 0 6px rgba(0,0,0,.18);
+}
+
+/* HEADER */
+
+.hdr{
+  position:relative;
+  display:grid;
+  grid-template-columns:128px 1fr;
+  gap:16px;
+  margin-bottom:14px;
+}
+
+.hdr__logo{padding:8px 0 0 12px}
+.hdr__logo img{width:94px}
+
+.hdr__title{
+  padding-top:8px;
+  margin-left:-32px;
+  z-index:5;
+}
+
+.hdr__brand{
+  font-family:"Times New Roman",Times,serif;
+  font-size:33px;
+  font-weight:700;
+  text-shadow:1.5px 1.5px 2px rgba(0,0,0,.35);
+}
+
+.hdr__banner{
+  position:absolute;
+  top:0;
+  right:0;
+  width:325px;
+  height:92px;
+  background:#0b4fb0;
+  display:flex;
+  align-items:flex-end;
+  justify-content:flex-end;
+  padding:0 26px 16px;
+}
+
+.hdr__bannerText{
+  color:#fff;
+  font-weight:800;
+  font-size:16px;
+}
+
+.hdr::after{
+  content:"";
+  position:absolute;
+  top:0;
+  right:325px;
+  border-top:92px solid transparent;
+  border-right:120px solid #0b4fb0;
+}
+
+/* FORM */
+
+.content{padding:22px 32px}
+
+.row{
+  display:grid;
+  grid-template-columns:140px 14px 1fr;
+  align-items:center;
+  min-height:34px;
+  margin-bottom:8px;
+}
+
+.row-fecha{
+  grid-template-columns:140px 14px 280px;
+  margin-bottom:12px;
+}
+
+.row-curp-tel{
+  display:grid;
+  grid-template-columns:140px 14px 1fr 70px 14px 220px;
+  align-items:center;
+  margin-bottom:8px;
+}
+
+.lbl{font-weight:700;font-size:15px}
+.lbl-right{text-align:right}
+.colon{text-align:center;font-weight:700}
+
+.input{
+  border:2px solid #000;
+  background:#eef6ff;
+  padding:4px 8px;
+  font-size:14px;
+  width:100%;
+}
+
+.input-full{width:100%}
+.input-fecha{width:280px}
+
+textarea.input{
+  resize:none;
+  line-height:1.35;
+}
+
+/* SECTIONS */
+
+.section-title{
+  background:#0b4fb0;
+  color:#fff;
+  font-weight:800;
+  text-align:center;
+  padding:5px 0;
+  margin:10px 0 12px;
+}
+
+/* TWO COLS */
+
+.two-cols{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  margin-top:4px;
+}
+
+/* EMPLEO */
+
+.empleo-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:12px;
+}
+
+.empleo-table th,
+.empleo-table td{
+  border:2px solid #000;
+  background:#eef6ff;
+  padding:6px;
+}
+
+/* CONDICIONES */
+
+.condiciones-text{
+  font-size:13px;
+  line-height:1.35;
+  margin:6px 0 10px;
+}
+
+.row-split{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+}
+
+/* REFERENCIAS */
+
+.referencias-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:8px;
+}
+
+.referencias-table th,
+.referencias-table td{
+  border:2px solid #000;
+  background:#eef6ff;
+  padding:6px;
+}
+
+.textarea-ref{
+  min-height:54px;
+  resize:none;
+}
+
+.referencias-text{
+  font-size:13px;
+  line-height:1.35;
+  margin:6px 0 12px;
+}
+
+/* ===== AVAL ===== */
+
+.aval-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:18px;
+}
+
+.aval-table th,
+.aval-table td{
+  border:2px solid #000;
+  background:#eef6ff;
+  padding:6px;
+}
+
+/* ===== FIRMA ===== */
+
+.firma-box{
+  margin-top:26px;
+  text-align:center;
+}
+
+.firma-line{
+  width:420px;
+  height:0;
+  border-top:4px solid #0b4fb0;
+  margin:0 auto 6px;
+}
+
+.firma-text{
+  font-weight:700;
+  font-size:15px;
+}
+
+/* FIRMA */
+
+.firma-box{
+  margin-top:40px;
+  text-align:center;
+}
+
+.firma-space{
+  height:120px; /* 👈 espacio amplio para firmar */
+}
+
+.firma-line{
+  width:320px;
+  height:3px;
+  background:#0b4fb0;
+  margin:0 auto 6px;
+}
+
+.firma-text{
+  font-weight:700;
+  font-size:15px;
+}
+
+/* ===============================
+   AJUSTES DEFINITIVOS DE IMPRESIÓN
+   =============================== */
+
+@page {
+  size: A4;
+  margin: 15mm;
+}
+
+@media print {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    padding: 0;
+    background: #fff;
+  }
+
+  .page {
+    margin: 0 auto;
+    border: none;
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+  }
+}
